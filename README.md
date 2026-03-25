@@ -1,4 +1,4 @@
-Hi 👋 My name is Trần Quang
+Hi 👋 My name is Trần Việt Quang
 ===========================
 
 Web Developer
